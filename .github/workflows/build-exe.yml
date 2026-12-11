@@ -17,10 +17,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install PyInstaller
-        run: pip install pyinstaller
+      - name: Install dependencies
+        run: pip install pyinstaller opencv-python
 
-      - name: Build EXE
+      - name: Build standalone EXE
         run: pyinstaller --onefile --noconsole xbox_capture_viewer.py
 
       - name: Upload EXE artifact
